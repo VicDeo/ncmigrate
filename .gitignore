@@ -1,0 +1,6 @@
+data/*
+output/*
+coverage.out
+main
+ncmigrate
+.env
